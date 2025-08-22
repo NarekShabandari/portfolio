@@ -1,23 +1,51 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #f8fafc;
+  --surface: #ffffff;
+  --primaryAccent: #1e3a8a;
+  --secondaryAccent: #38bdf8;
+  --text: #111827;
+  --highlight: #10b981;
+  --border: #e5e7eb;
 }
 
-@theme inline {
+:root.dark {
+  --background: #0f172a;
+  --surface: #1e293b;
+  --primaryAccent: #38bdf8;
+  --secondaryAccent: #1e3a8a;
+  --text: #f8fafc;
+  --highlight: #10b981;
+  --border: #334155;
+}
+@theme {
   --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-primaryAccent: var(--primaryAccent);
+  --color-secondaryAccent: var(--secondaryAccent);
+  --color-text: var(--text);
+  --color-highlight: var(--highlight);
+  --color-border: var(--border);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer theme {
+  .dark {
+    --color-background: var(--background);
+    --color-surface: var(--surface);
+    --color-primaryAccent: var(--primaryAccent);
+    --color-secondaryAccent: var(--secondaryAccent);
+    --color-text: var(--text);
+    --color-highlight: var(--highlight);
+    --color-border: var(--border);
+    --font-sans: var(--font-geist-sans);
+    --font-mono: var(--font-geist-mono);
   }
 }
+
+@custom-variant dark (&:where(.dark, .dark *));
 
 body {
   background: var(--background);
