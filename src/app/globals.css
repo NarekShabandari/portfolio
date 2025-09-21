@@ -1,31 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #f8fafc;
+  --background: #f9fafb;
   --surface: #ffffff;
-  --primaryAccent: #1e3a8a;
-  --secondaryAccent: #38bdf8;
-  --text: #111827;
-  --highlight: #10b981;
+  --primaryText: #111827;
+  --secondaryText: #6b7280;
+  --accent: #2563eb;
+  --accentHover: #1e40af;
   --border: #e5e7eb;
 }
 
 :root.dark {
   --background: #0f172a;
   --surface: #1e293b;
-  --primaryAccent: #38bdf8;
-  --secondaryAccent: #1e3a8a;
-  --text: #f8fafc;
-  --highlight: #10b981;
+  --primaryText: #f8fafc;
+  --secondaryText: #94a3b8;
+  --accent: #3b82f6;
+  --accentHover: #60a5fa;
   --border: #334155;
 }
+
 @theme {
   --color-background: var(--background);
   --color-surface: var(--surface);
-  --color-primaryAccent: var(--primaryAccent);
-  --color-secondaryAccent: var(--secondaryAccent);
-  --color-text: var(--text);
-  --color-highlight: var(--highlight);
+  --color-primaryText: var(--primaryText);
+  --color-secondaryText: var(--secondaryText);
+  --color-accent: var(--accent);
+  --color-accentHover: var(--accentHover);
   --color-border: var(--border);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
@@ -35,10 +36,10 @@
   .dark {
     --color-background: var(--background);
     --color-surface: var(--surface);
-    --color-primaryAccent: var(--primaryAccent);
-    --color-secondaryAccent: var(--secondaryAccent);
-    --color-text: var(--text);
-    --color-highlight: var(--highlight);
+    --color-primaryText: var(--primaryText);
+    --color-secondaryText: var(--secondaryText);
+    --color-accent: var(--accent);
+    --color-accentHover: var(--accentHover);
     --color-border: var(--border);
     --font-sans: var(--font-geist-sans);
     --font-mono: var(--font-geist-mono);

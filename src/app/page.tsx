@@ -1,5 +1,6 @@
 "use client";
 
+import { ContactSection } from "@/components/ContactSection";
 import { useTheme } from "next-themes";
 import Image from "next/image";
 import { AiOutlinePython } from "react-icons/ai";
@@ -32,25 +33,25 @@ export default function Home() {
         <div className="max-w-7xl w-full h-full flex items-center justify-center gap-6">
           <nav className="h-full">
             <ul className="w-full h-full flex items-center justify-center gap-6">
-              <li className="text-text hover:text-primaryAccent cursor-pointer">
+              <li className="text-accent hover:text-primaryText cursor-pointer">
                 Home
               </li>
-              <li className="text-text hover:text-primaryAccent cursor-pointer">
+              <li className="text-accent hover:text-primaryText cursor-pointer">
                 Services
               </li>
-              <li className="text-text hover:text-primaryAccent cursor-pointer">
+              <li className="text-accent hover:text-primaryText cursor-pointer">
                 Projects
               </li>
-              <li className="text-text hover:text-primaryAccent cursor-pointer">
+              <li className="text-accent hover:text-primaryText cursor-pointer">
                 Contact
               </li>
             </ul>
           </nav>
           <button className="w-6 h-6" onClick={themeChangeHandler}>
             {theme === "dark" ? (
-              <MdOutlineWbSunny className="text-text hover:text-primaryAccent cursor-pointer" />
+              <MdOutlineWbSunny className="text-accent hover:text-primaryText cursor-pointer" />
             ) : (
-              <IoMoonSharp className="text-text hover:text-primaryAccent cursor-pointer" />
+              <IoMoonSharp className="text-accent hover:text-primaryText cursor-pointer" />
             )}
           </button>
         </div>
@@ -67,10 +68,10 @@ export default function Home() {
             />
           </div>
           <div className="w-full">
-            <h1 className="text-text text-xl font-semibold">
+            <h1 className="text-accent text-xl font-semibold">
               Crafting Digital Experiences with Elegance and Precision
             </h1>
-            <p className="text-text ">
+            <p className="text-accent ">
               I’m Narek, a full-stack developer passionate about building
               modern, scalable, and user-focused applications. Blending clean
               design with robust code, I turn ideas into digital solutions that
@@ -81,57 +82,62 @@ export default function Home() {
         <section className="mx-auto max-w-[1440px]  w-full mt-16 flex items-center justify-center gap-12  flex-col">
           <div className="flex items-center justify-center gap-12">
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <IoLogoHtml5 className="text-text -rotate-45 " size={32} />
+              <IoLogoHtml5 className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <IoLogoCss3 className="text-text -rotate-45 " size={32} />
+              <IoLogoCss3 className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <SiTailwindcss className="text-text -rotate-45 " size={32} />
+              <SiTailwindcss className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaJsSquare className="text-text -rotate-45 " size={32} />
+              <FaJsSquare className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <BiLogoTypescript className="text-text -rotate-45 " size={32} />
+              <BiLogoTypescript className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaReact className="text-text -rotate-45 " size={32} />
+              <FaReact className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <RiNextjsLine className="text-text -rotate-45 " size={32} />
+              <RiNextjsLine className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <TbBrandReactNative className="text-text -rotate-45 " size={32} />
+              <TbBrandReactNative
+                className="text-accent -rotate-45 "
+                size={32}
+              />
             </div>
           </div>
           <div className="flex items-center justify-center gap-12">
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaNode className="text-text -rotate-45 " size={32} />
+              <FaNode className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaPhp className="text-text -rotate-45 " size={32} />
+              <FaPhp className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <DiCodeigniter className="text-text -rotate-45 " size={32} />
+              <DiCodeigniter className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <AiOutlinePython className="text-text -rotate-45 " size={32} />
+              <AiOutlinePython className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <DiDjango className="text-text -rotate-45 " size={32} />
+              <DiDjango className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaDocker className="text-text -rotate-45 " size={32} />
+              <FaDocker className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <DiNginx className="text-text -rotate-45 " size={32} />
+              <DiNginx className="text-accent -rotate-45 " size={32} />
             </div>
             <div className="flex items-center justify-center h-[68px] w-[68px] rotate-45 bg-surface rounded-xl ">
-              <FaLinux className="text-text -rotate-45 " size={32} />
+              <FaLinux className="text-accent -rotate-45 " size={32} />
             </div>
           </div>
         </section>
+
+        <ContactSection />
       </main>
       <footer></footer>
     </div>
