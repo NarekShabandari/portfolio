@@ -33,11 +33,11 @@ const ContactSection = () => {
             </div>
             <div className="flex items-center justify-start gap-4 cursor-pointer">
               <BsTelegram size={32} fill="#24A1DE" />
-              <span className="text-primaryText text-[14px]">narek_1</span>
+              <span className="text-primaryText text-[14px]">@narek_shabandari</span>
             </div>
             <div className="flex items-center justify-start gap-4 cursor-pointer">
               <MdWhatsapp size={32} fill="#25D366" />
-              <span className="text-primaryText text-[14px]">09019877909</span>
+              <span className="text-primaryText text-[14px]">+374 44 979896</span>
             </div>
           </div>
         </div>
