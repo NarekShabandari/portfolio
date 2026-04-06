@@ -11,10 +11,7 @@ const ContactSection = () => {
   };
 
   return (
-    <section className="my-12 max-w-[1024px] w-full mx-auto">
-      <h2 className="text-primaryText text-[32px] font-bold text-center mb-8">
-        Contact
-      </h2>
+    <section className="max-w-5xl w-full mx-auto">
       <div className="flex items-center justify-center gap-8 w-full">
         <div className="w-full flex flex-col items-start justify-start gap-4">
           <h3 className="text-primaryText font-semibold text-[20px]">
@@ -33,17 +30,21 @@ const ContactSection = () => {
             </div>
             <div className="flex items-center justify-start gap-4 cursor-pointer">
               <BsTelegram size={32} fill="#24A1DE" />
-              <span className="text-primaryText text-[14px]">@narek_shabandari</span>
+              <span className="text-primaryText text-[14px]">
+                @narek_shabandari
+              </span>
             </div>
             <div className="flex items-center justify-start gap-4 cursor-pointer">
               <MdWhatsapp size={32} fill="#25D366" />
-              <span className="text-primaryText text-[14px]">+374 44 979896</span>
+              <span className="text-primaryText text-[14px]">
+                +374 44 979896
+              </span>
             </div>
           </div>
         </div>
 
         <form
-          className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-[8px]"
+          className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg"
           onSubmit={handleFormOnSubmit}
         >
           <CustomInput label="Name" htmlFor="Name" />

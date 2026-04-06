@@ -1,10 +1,9 @@
 import { DetailedHTMLProps, TextareaHTMLAttributes } from "react";
 
-interface CustomTextAreaProps
-  extends DetailedHTMLProps<
-    TextareaHTMLAttributes<HTMLTextAreaElement>,
-    HTMLTextAreaElement
-  > {
+interface CustomTextAreaProps extends DetailedHTMLProps<
+  TextareaHTMLAttributes<HTMLTextAreaElement>,
+  HTMLTextAreaElement
+> {
   label?: string;
   htmlFor?: string;
 }
@@ -18,7 +17,7 @@ const CustomTextArea = ({ label, htmlFor, ...rest }: CustomTextAreaProps) => {
         </label>
       )}
       <textarea
-        className="rounded-[8px]  w-full text-[16px] bg-background p-4 min-h-[160px] resize-none"
+        className="rounded-lg  w-full text-[16px] bg-background p-4 min-h-40 resize-none"
         id={htmlFor}
         name={htmlFor}
         {...rest}
