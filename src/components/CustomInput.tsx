@@ -18,7 +18,7 @@ const CustomInput = ({ label, htmlFor, ...rest }: CustomInputProps) => {
         </label>
       )}
       <input
-        className="rounded-[8px] min-h-12 w-full text-[16px] bg-background px-4"
+        className="rounded-lg min-h-12 w-full text-[16px] bg-background px-4"
         id={htmlFor}
         name={htmlFor}
         type="text"
