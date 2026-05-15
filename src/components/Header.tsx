@@ -11,27 +11,36 @@ const Header = () => {
   };
 
   return (
-    <header className=" w-full h-12 bg-surface flex justify-center items-center">
-      <div className="max-w-7xl w-full h-full flex items-center justify-center gap-6">
-        <nav className="h-full">
+    <header className=" w-full h-12 bg-background border-b border-secondary/20 flex justify-center items-center">
+      <div className="max-w-7xl w-full h-full flex items-center justify-between gap-6">
+        <div className="flex items-center justify-start flex-1 ">
+          <div className="w-2 h-2 bg-secondary rounded-full shadow-md shadow-secondary"></div>
+          <a href="#" className="text-primaryText font-bold  ml-2">
+            Narek <span className="text-accent">Shabandari</span>
+          </a>
+        </div>
+        <nav className="h-full flex-1 ">
           <ul className="w-full h-full flex items-center justify-center gap-6">
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              Home
+              About
             </li>
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              Services
+              Skills
             </li>
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              Projects
+              Experience
             </li>
             <li className="text-accent hover:text-primaryText cursor-pointer">
               Contact
             </li>
           </ul>
         </nav>
-        <button className="w-6 h-6" onClick={themeChangeHandler}>
+        <button
+          className="w-6 h-6 flex-1 flex justify-end items-center"
+          onClick={themeChangeHandler}
+        >
           {theme === "dark" ? (
-            <MdOutlineWbSunny className="text-accent hover:text-primaryText cursor-pointer" />
+            <MdOutlineWbSunny className="text-secondary hover:text-primaryText cursor-pointer" />
           ) : (
             <IoMoonSharp className="text-accent hover:text-primaryText cursor-pointer" />
           )}
