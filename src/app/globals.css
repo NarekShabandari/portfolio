@@ -3,6 +3,7 @@
 :root {
   --background: #f9fafb;
   --surface: #ffffff;
+  --surfaceHover: #061729;
   --primaryText: #111827;
   --secondaryText: #6b7280;
   --accent: #2563eb;
@@ -15,6 +16,7 @@
 :root.dark {
   --background: #040d1e;
   --surface: #1e293b;
+  --surfaceHover: #061729;
   --primaryText: #f8fafc;
   --secondaryText: #94a3b8;
   --accent: #9fa8a5;
@@ -27,6 +29,7 @@
 @theme {
   --color-background: var(--background);
   --color-surface: var(--surface);
+  --color-surfaceHover: var(--surfaceHover);
   --color-primaryText: var(--primaryText);
   --color-secondaryText: var(--secondaryText);
   --color-accent: var(--accent);
@@ -42,6 +45,7 @@
   .dark {
     --color-background: var(--background);
     --color-surface: var(--surface);
+    --color-surfaceHover: var(--surfaceHover);
     --color-primaryText: var(--primaryText);
     --color-secondaryText: var(--secondaryText);
     --color-accent: var(--accent);

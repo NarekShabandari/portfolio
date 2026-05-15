@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MdOutlineEmail } from "react-icons/md";
 
 const HeroSection = () => {
   return (
@@ -13,15 +14,19 @@ const HeroSection = () => {
         />
       </div>
       <div className="w-full">
-        <h1 className="text-accent text-xl font-semibold">
-          Crafting Digital Experiences with Elegance and Precision
+        <h1 className="text-primaryText text-4xl font-semibold">
+          Crafting Digital Experiences
         </h1>
-        <p className="text-accent ">
-          I’m Narek, a full-stack developer passionate about building modern,
-          scalable, and user-focused applications. Blending clean design with
-          robust code, I turn ideas into digital solutions that leave a lasting
-          impact.
+        <p className="text-accent text-lg mt-10">
+          I’m <span className="text-primaryText">Narek Shabandari</span>, a
+          full-stack developer passionate about building modern, scalable, and
+          user-focused applications. Blending clean design with robust code, I
+          turn ideas into digital solutions that leave a lasting impact.
         </p>
+        <button className="flex items-center justify-start gap-2 rounded-full hover:cursor-pointer text-lg hover:bg-surfaceHover bg-transparent border border-accent  px-4 py-1 mt-6 text-primaryText">
+          <MdOutlineEmail />
+          Get in touch
+        </button>
       </div>
     </section>
   );
