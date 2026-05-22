@@ -39,10 +39,10 @@ const Header = () => {
           className="w-6 h-6 flex-1 flex justify-end items-center"
           onClick={themeChangeHandler}
         >
-          {theme === "dark" ? (
-            <MdOutlineWbSunny className="text-secondary hover:text-primaryText cursor-pointer" />
-          ) : (
+          {theme === "light" ? (
             <IoMoonSharp className="text-accent hover:text-primaryText cursor-pointer" />
+          ) : (
+            <MdOutlineWbSunny className="text-secondary hover:text-primaryText cursor-pointer" />
           )}
         </button>
       </div>
