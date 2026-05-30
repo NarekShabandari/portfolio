@@ -1,9 +1,8 @@
 import Image from "next/image";
-import { MdOutlineEmail } from "react-icons/md";
 
 const HeroSection = () => {
   return (
-    <section className="max-w-7xl mx-auto min-h-100 w-full flex items-center justify-between ">
+    <section className="max-w-7xl mx-auto w-full flex items-center justify-between mt-30 mb-40 ">
       <div className="relative p-2 rounded-xl w-full flex items-center justify-center">
         <Image
           priority
@@ -24,10 +23,10 @@ const HeroSection = () => {
           user-focused applications. Blending clean design with robust code, I
           turn ideas into digital solutions that leave a lasting impact.
         </p>
-        <button className="flex items-center justify-start gap-2 rounded-full hover:cursor-pointer text-lg hover:bg-surfaceHover bg-transparent border border-accent  px-4 py-1 mt-6 text-primaryText">
+        {/* <button className="flex items-center justify-start gap-2 rounded-full hover:cursor-pointer text-lg hover:bg-surfaceHover bg-transparent border border-accent  px-4 py-1 mt-6 text-primaryText">
           <MdOutlineEmail />
           Get in touch
-        </button>
+        </button> */}
       </div>
     </section>
   );
