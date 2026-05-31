@@ -27,7 +27,7 @@ const HeroSection = () => {
           href="#contact"
           className="flex w-fit items-center justify-start gap-2 rounded-full hover:cursor-pointer text-lg hover:bg-surfaceHover bg-transparent border border-accent  px-4 py-1 mt-6 text-primaryText"
         >
-          {/* <MdOutlineEmail /> */}
+          <MdOutlineEmail />
           Get in touch
         </a>
       </div>
