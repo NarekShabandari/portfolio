@@ -1,6 +1,6 @@
 import { FormEventHandler } from "react";
 import { BsTelegram } from "react-icons/bs";
-import { MdEmail, MdWhatsapp } from "react-icons/md";
+import { MdEmail } from "react-icons/md";
 import { CustomButton } from "./CustomButton";
 import { CustomInput } from "./CustomInput";
 import { CustomTextArea } from "./CustomTextArea";
@@ -30,10 +30,10 @@ const ContactSection = () => {
               <BsTelegram size={32} fill="#24A1DE" />
               <span className="text-primaryText ">@narek_shabandari</span>
             </div>
-            <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
+            {/* <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
               <MdWhatsapp size={32} fill="#25D366" />
               <span className="text-primaryText ">+374 44 979896</span>
-            </div>
+            </div> */}
           </div>
         </div>
 

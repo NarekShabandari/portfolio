@@ -11,10 +11,10 @@ const ExperienceSection = () => {
           <span className="text-secondary mb-2">2025-2026</span>
           <h3 className="text-2xl text-primaryText ">Frontend Team Lead</h3>
           <Link
-            className=" text-accent hover:text-secondary mb-5"
+            className="text-accent hover:text-secondary mb-5"
             href="https://ariomex.com/en"
           >
-            Ariomex | ariomex.com/en
+            Private Company
           </Link>
           <p className="mb-2 text-lg max-w-3/4">
             Lead a team of 5 engineers. Own architecture for a multi-tenant
@@ -47,7 +47,7 @@ const ExperienceSection = () => {
             className="text-accent hover:text-secondary mb-5"
             href="https://ariomex.com/en"
           >
-            Ariomex | ariomex.com/en
+            Private Company
           </Link>
           <p className="mb-2 text-lg max-w-3/4">
             Expanded into the backend stack — Node/PHP Codeigniter services.
@@ -79,7 +79,7 @@ const ExperienceSection = () => {
             className="text-accent hover:text-secondary mb-5"
             href="https://ariomex.com/en"
           >
-            Ariomex | ariomex.com/en
+            Private Company
           </Link>
           <p className="mb-2 text-lg max-w-3/4">
             Contributed to the development of a multi-tenant SaaS platform,
@@ -106,7 +106,7 @@ const ExperienceSection = () => {
             className="text-accent hover:text-secondary mb-5"
             href="https://ariomex.com/en"
           >
-            Ariomex | ariomex.com/en
+            Private Company
           </Link>
           <p className="mb-2 text-lg max-w-3/4">
             Assisted in the development of web applications using modern
