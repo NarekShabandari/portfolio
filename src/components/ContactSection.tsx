@@ -47,7 +47,12 @@ const ContactSection = () => {
                 narekshabandari01@gmail.com
               </span>
             </div>
-            <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
+            <div
+              className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer"
+              onClick={() =>
+                window.open("https://t.me/narek_shabandari", "_blank")
+              }
+            >
               <BsTelegram size={32} fill="#24A1DE" />
               <span className="text-primaryText ">@narek_shabandari</span>
             </div>
