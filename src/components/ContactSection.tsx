@@ -1,4 +1,4 @@
-import { FormEventHandler, useState } from "react";
+import { useState } from "react";
 import { BsTelegram } from "react-icons/bs";
 import { MdCheck, MdEmail } from "react-icons/md";
 import { CustomButton } from "./CustomButton";
@@ -14,8 +14,25 @@ const ContactSection = () => {
     setTimeout(() => setIsCopied(false), 2000);
   };
 
-  const handleFormOnSubmit: FormEventHandler<HTMLFormElement> = (e) => {
+  const handleFormOnSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+
+    const form = e.currentTarget;
+    const name = (form.elements.namedItem("from_name") as HTMLInputElement)
+      .value;
+    const email = (form.elements.namedItem("from_email") as HTMLInputElement)
+      .value;
+    const message = (form.elements.namedItem("message") as HTMLTextAreaElement)
+      .value;
+
+    const body = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+    );
+
+    window.open(
+      `mailto:narekshabandari01@gmail.com?subject=Portfolio&body=${body}`,
+      "_blank",
+    );
   };
 
   return (
@@ -67,10 +84,10 @@ const ContactSection = () => {
           className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg border border-secondary/50"
           onSubmit={handleFormOnSubmit}
         >
-          <CustomInput label="Name" htmlFor="Name" />
-          <CustomInput label="Email" htmlFor="Email" />
-          <CustomTextArea label="Message" htmlFor="Message" />
-          <CustomButton>Send Message</CustomButton>
+          <CustomInput label="Name" htmlFor="Name" name="from_name" />
+          <CustomInput label="Email" htmlFor="Email" name="from_email" />
+          <CustomTextArea label="Message" htmlFor="Message" name="message" />
+          <CustomButton type="submit">Send Message</CustomButton>
         </form>
       </div>
     </section>
