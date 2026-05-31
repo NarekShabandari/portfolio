@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { MdOutlineEmail } from "react-icons/md";
 
 const HeroSection = () => {
   return (
