@@ -1,17 +1,35 @@
-import { FormEventHandler } from "react";
+import { FormEventHandler, useState } from "react";
 import { BsTelegram } from "react-icons/bs";
-import { MdEmail } from "react-icons/md";
+import { MdCheck, MdEmail } from "react-icons/md";
 import { CustomButton } from "./CustomButton";
 import { CustomInput } from "./CustomInput";
 import { CustomTextArea } from "./CustomTextArea";
 
 const ContactSection = () => {
+  const [isCopied, setIsCopied] = useState<boolean>(false);
+
+  const handleCopy = async () => {
+    await navigator.clipboard.writeText("narekshabandari01@gmail.com");
+    setIsCopied(true);
+    setTimeout(() => setIsCopied(false), 2000);
+  };
+
   const handleFormOnSubmit: FormEventHandler<HTMLFormElement> = (e) => {
     e.preventDefault();
   };
 
   return (
     <section className="max-w-7xl mx-auto min-h-100 w-full my-15" id="contact">
+      <div
+        className={`fixed top-6 left-1/2 -translate-x-1/2 flex items-center gap-2 bg-surface text-onPrimaryText text-sm px-4 py-2 rounded-full shadow-lg transition-all duration-300 z-50 ${
+          isCopied
+            ? "opacity-100 translate-y-0"
+            : "opacity-0 translate-y-2 pointer-events-none"
+        }`}
+      >
+        <MdCheck size={16} className="text-green-400" />
+        Copied to clipboard!
+      </div>
       <div className="flex items-start justify-center gap-8 w-full">
         <div className="w-full flex flex-col items-start justify-start gap-4">
           <h2 className="text-4xl text-primaryText mb-5">Contact Me</h2>
@@ -20,9 +38,12 @@ const ContactSection = () => {
             development, collaboration, or just a chat, I’m only a message away.
           </p>
           <div className="flex flex-col justify-start items-start gap-5">
-            <div className="flex items-center border border-secondary/50 px-5 py-2 rounded-full justify-start gap-4 cursor-pointer">
+            <div
+              className="flex items-center border border-secondary/50 px-5 py-2 rounded-full justify-start gap-4 cursor-pointer"
+              onClick={handleCopy}
+            >
               <MdEmail size={32} fill="#c71c1c" />
-              <span className="text-primaryText ">
+              <span className="text-primaryText">
                 narekshabandari01@gmail.com
               </span>
             </div>
