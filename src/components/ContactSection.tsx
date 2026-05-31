@@ -11,7 +11,7 @@ const ContactSection = () => {
   };
 
   return (
-    <section className="max-w-7xl mx-auto min-h-100 w-full my-15">
+    <section className="max-w-7xl mx-auto min-h-100 w-full my-15" id="contact">
       <div className="flex items-start justify-center gap-8 w-full">
         <div className="w-full flex flex-col items-start justify-start gap-4">
           <h2 className="text-4xl text-primaryText mb-5">Contact Me</h2>

@@ -22,16 +22,13 @@ const Header = () => {
         <nav className="h-full flex-1 ">
           <ul className="w-full h-full flex items-center justify-center gap-6">
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              About
+              <a href="#about">About</a>
             </li>
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              Skills
+              <a href="#experience">Experience</a>
             </li>
             <li className="text-accent hover:text-primaryText cursor-pointer">
-              Experience
-            </li>
-            <li className="text-accent hover:text-primaryText cursor-pointer">
-              Contact
+              <a href="#contact">Contact</a>
             </li>
           </ul>
         </nav>

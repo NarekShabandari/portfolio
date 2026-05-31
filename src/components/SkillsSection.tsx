@@ -14,7 +14,10 @@ const skills = [
 
 const SkillsSection = () => {
   return (
-    <div className="w-full overflow-hidden py-4 border-t border-b border-secondary/50 ">
+    <div
+      className="w-full overflow-hidden py-4 border-t border-b border-secondary/50 "
+      id="skills"
+    >
       <div className="flex w-max animate-marquee gap-12">
         {[...skills, ...skills].map((skill, index) => (
           <div key={index} className="flex items-center gap-12 min-w-fit">

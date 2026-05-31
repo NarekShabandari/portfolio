@@ -2,7 +2,7 @@ import Link from "next/link";
 
 const ExperienceSection = () => {
   return (
-    <section className="max-w-7xl mx-auto min-h-100 w-full">
+    <section className="max-w-7xl mx-auto min-h-100 w-full" id="experience">
       <h2 className="text-4xl text-primaryText mb-10">Experience</h2>
 
       <ol className="border-s px-10 border-accent/50 w-full">

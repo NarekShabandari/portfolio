@@ -1,6 +1,6 @@
 const AboutSection = () => {
   return (
-    <section className="max-w-7xl mx-auto mb-30 w-full">
+    <section className="max-w-7xl mx-auto mb-30 w-full" id="about">
       <h2 className="text-4xl text-primaryText mb-10">About Me</h2>
       <p className="text-xl text-accent leading-10">
         Versatile Full-Stack Developer with extensive experience building
