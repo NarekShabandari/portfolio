@@ -1,10 +1,9 @@
 import { DetailedHTMLProps, InputHTMLAttributes } from "react";
 
-interface CustomInputProps
-  extends DetailedHTMLProps<
-    InputHTMLAttributes<HTMLInputElement>,
-    HTMLInputElement
-  > {
+interface CustomInputProps extends DetailedHTMLProps<
+  InputHTMLAttributes<HTMLInputElement>,
+  HTMLInputElement
+> {
   label?: string;
   htmlFor?: string;
 }
@@ -18,7 +17,7 @@ const CustomInput = ({ label, htmlFor, ...rest }: CustomInputProps) => {
         </label>
       )}
       <input
-        className="rounded-lg min-h-12 w-full text-[16px] bg-background px-4"
+        className="rounded-lg border border-secondary/50 min-h-12 w-full text-[16px] bg-background px-4"
         id={htmlFor}
         name={htmlFor}
         type="text"

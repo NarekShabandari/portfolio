@@ -11,40 +11,34 @@ const ContactSection = () => {
   };
 
   return (
-    <section className="max-w-5xl w-full mx-auto">
-      <div className="flex items-center justify-center gap-8 w-full">
+    <section className="max-w-7xl mx-auto min-h-100 w-full my-15">
+      <div className="flex items-start justify-center gap-8 w-full">
         <div className="w-full flex flex-col items-start justify-start gap-4">
-          <h3 className="text-primaryText font-semibold text-[20px]">
-            Contact me
-          </h3>
-          <p className="text-secondaryText text-[16px]">
+          <h2 className="text-4xl text-primaryText mb-5">Contact Me</h2>
+          <p className="text-secondaryText text-lg mb-5">
             Let’s build something amazing together. Whether it’s web
             development, collaboration, or just a chat, I’m only a message away.
           </p>
           <div className="flex flex-col justify-start items-start gap-5">
-            <div className="flex items-center justify-start gap-4 cursor-pointer">
+            <div className="flex items-center border border-secondary/50 px-5 py-2 rounded-full justify-start gap-4 cursor-pointer">
               <MdEmail size={32} fill="#c71c1c" />
-              <span className="text-primaryText text-[14px]">
+              <span className="text-primaryText ">
                 narekshabandari01@gmail.com
               </span>
             </div>
-            <div className="flex items-center justify-start gap-4 cursor-pointer">
+            <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
               <BsTelegram size={32} fill="#24A1DE" />
-              <span className="text-primaryText text-[14px]">
-                @narek_shabandari
-              </span>
+              <span className="text-primaryText ">@narek_shabandari</span>
             </div>
-            <div className="flex items-center justify-start gap-4 cursor-pointer">
+            <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
               <MdWhatsapp size={32} fill="#25D366" />
-              <span className="text-primaryText text-[14px]">
-                +374 44 979896
-              </span>
+              <span className="text-primaryText ">+374 44 979896</span>
             </div>
           </div>
         </div>
 
         <form
-          className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg"
+          className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg border border-secondary/50"
           onSubmit={handleFormOnSubmit}
         >
           <CustomInput label="Name" htmlFor="Name" />

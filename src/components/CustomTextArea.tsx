@@ -17,7 +17,7 @@ const CustomTextArea = ({ label, htmlFor, ...rest }: CustomTextAreaProps) => {
         </label>
       )}
       <textarea
-        className="rounded-lg  w-full text-[16px] bg-background p-4 min-h-40 resize-none"
+        className="rounded-lg border border-secondary/50 w-full text-[16px] bg-background p-4 min-h-40 resize-none"
         id={htmlFor}
         name={htmlFor}
         {...rest}
