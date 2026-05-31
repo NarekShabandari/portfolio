@@ -23,13 +23,13 @@ const HeroSection = () => {
           user-focused applications. Blending clean design with robust code, I
           turn ideas into digital solutions that leave a lasting impact.
         </p>
-        {/* <a
+        <a
           href="#contact"
           className="flex w-fit items-center justify-start gap-2 rounded-full hover:cursor-pointer text-lg hover:bg-surfaceHover bg-transparent border border-accent  px-4 py-1 mt-6 text-primaryText"
         >
-          <MdOutlineEmail />
+          {/* <MdOutlineEmail /> */}
           Get in touch
-        </a> */}
+        </a>
       </div>
     </section>
   );
