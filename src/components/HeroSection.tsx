@@ -2,7 +2,6 @@ import Image from "next/image";
 import { MdOutlineEmail } from "react-icons/md";
 
 const HeroSection = () => {
-  // test
   return (
     <section className="max-w-7xl mx-auto w-full flex items-center justify-between mt-30 mb-40 ">
       <div className="relative p-2 rounded-xl w-full flex items-center justify-center">

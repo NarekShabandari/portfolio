@@ -56,7 +56,7 @@ const ContactSection = () => {
           </p>
           <div className="flex flex-col justify-start items-start gap-5">
             <div
-              className="flex items-center border border-secondary/50 px-5 py-2 rounded-full justify-start gap-4 cursor-pointer"
+              className="flex items-center border border-secondary/50 px-5 py-2 rounded-full justify-start gap-4 cursor-pointer hover:bg-surfaceHover"
               onClick={handleCopy}
             >
               <MdEmail size={32} fill="#c71c1c" />
@@ -65,7 +65,7 @@ const ContactSection = () => {
               </span>
             </div>
             <div
-              className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer"
+              className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer hover:bg-surfaceHover"
               onClick={() =>
                 window.open("https://t.me/narek_shabandari", "_blank")
               }
