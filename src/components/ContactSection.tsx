@@ -52,8 +52,10 @@ const ContactSection = () => {
       </div>
       <div className="flex items-start justify-center gap-8 w-full">
         <div className="w-full flex flex-col items-start justify-start gap-4">
-          <h2 className="text-4xl text-primaryText mb-5">Contact Me</h2>
-          <p className="text-secondaryText text-lg mb-5">
+          <h2 className="text-3xl lg:text-4xl text-primaryText mb-5">
+            Contact Me
+          </h2>
+          <p className="text-secondaryText lg:text-lg mb-5">
             Let’s build something amazing together. Whether it’s web
             development, collaboration, or just a chat, I’m only a message away.
           </p>
@@ -63,7 +65,7 @@ const ContactSection = () => {
               onClick={handleCopy}
             >
               <MdEmail size={32} fill="#c71c1c" />
-              <span className="text-primaryText">
+              <span className="text-primaryText text-sm lg:text-md">
                 narekshabandari01@gmail.com
               </span>
             </div>
@@ -74,7 +76,9 @@ const ContactSection = () => {
               }
             >
               <BsTelegram size={32} fill="#24A1DE" />
-              <span className="text-primaryText ">@narek_shabandari</span>
+              <span className="text-primaryText text-sm lg:text-md">
+                @narek_shabandari
+              </span>
             </div>
             {/* <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
               <MdWhatsapp size={32} fill="#25D366" />
