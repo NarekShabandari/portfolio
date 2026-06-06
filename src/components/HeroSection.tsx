@@ -3,8 +3,8 @@ import { MdOutlineEmail } from "react-icons/md";
 
 const HeroSection = () => {
   return (
-    <section className="max-w-7xl mx-auto w-full flex items-center justify-between mt-30 mb-40 ">
-      <div className="relative p-2 rounded-xl w-full flex items-center justify-center">
+    <section className="max-w-7xl mx-auto w-full flex items-center justify-between mt-30 mb-40 flex-col lg:flex-row">
+      <div className="relative p-2 rounded-xl w-full  items-center justify-center hidden lg:flex">
         <Image
           priority
           src={"/hero.webp"}
@@ -14,7 +14,7 @@ const HeroSection = () => {
           className="rounded-xl"
         />
       </div>
-      <div className="w-full">
+      <div className="w-full px-10 lg:px-2">
         <h1 className="text-primaryText text-4xl font-semibold">
           Crafting Digital Experiences
         </h1>

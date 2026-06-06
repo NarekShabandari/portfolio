@@ -2,7 +2,10 @@ import Link from "next/link";
 
 const ExperienceSection = () => {
   return (
-    <section className="max-w-7xl mx-auto min-h-100 w-full" id="experience">
+    <section
+      className="max-w-7xl mx-auto min-h-100 w-full px-10 lg:px-2"
+      id="experience"
+    >
       <h2 className="text-4xl text-primaryText mb-10">Experience</h2>
 
       <ol className="border-s px-10 border-accent/50 w-full">
@@ -21,17 +24,17 @@ const ExperienceSection = () => {
             React/Next.js platform serving 120k+ users. Set technical direction,
             run code reviews, mentor junior-level devs.
           </p>
-          <div className=" flex items-center justify-start gap-5">
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+          <div className=" flex items-center justify-start gap-5 flex-wrap">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               Leadership
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               Architecture
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent  ">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit  ">
               Nextjs
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               React
             </span>
           </div>
@@ -53,17 +56,17 @@ const ExperienceSection = () => {
             Expanded into the backend stack — Node/PHP Codeigniter services.
             Designed database, shipped Docker/Nginx deploys on Linux.
           </p>
-          <div className=" flex items-center justify-start gap-5">
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+          <div className=" flex items-center justify-start gap-5 flex-wrap">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               Nodejs
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               PHP Codeigniter
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               MySQL
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               Docker
             </span>
           </div>
@@ -86,11 +89,11 @@ const ExperienceSection = () => {
             focusing on improving performance and user interface. Participated
             in code reviews and mentored junior developers.
           </p>
-          <div className=" flex items-center justify-start gap-5">
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+          <div className=" flex items-center justify-start gap-5 flex-wrap">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               Nextjs
             </span>
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               React
             </span>
           </div>
@@ -113,8 +116,8 @@ const ExperienceSection = () => {
             JavaScript frameworks. Gained experience in responsive design and
             cross-browser compatibility.
           </p>
-          <div className=" flex items-center justify-start gap-5">
-            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent">
+          <div className=" flex items-center justify-start gap-5 flex-wrap">
+            <span className="rounded-full w-fit py-1 px-3 border border-accent text-accent min-w-fit">
               React
             </span>
           </div>

@@ -36,7 +36,10 @@ const ContactSection = () => {
   };
 
   return (
-    <section className="max-w-7xl mx-auto min-h-100 w-full my-15" id="contact">
+    <section
+      className="max-w-7xl mx-auto min-h-100 w-full my-15 px-10 lg:px-2"
+      id="contact"
+    >
       <div
         className={`fixed top-6 left-1/2 -translate-x-1/2 flex items-center gap-2 bg-surface text-onPrimaryText text-sm px-4 py-2 rounded-full shadow-lg transition-all duration-300 z-50 ${
           isCopied
@@ -81,7 +84,7 @@ const ContactSection = () => {
         </div>
 
         <form
-          className="w-full flex flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg border border-secondary/50"
+          className="w-full flex-col gap-4 items-start justify-start p-5 bg-surface rounded-lg border border-secondary/50 hidden lg:flex "
           onSubmit={handleFormOnSubmit}
         >
           <CustomInput label="Name" htmlFor="Name" name="from_name" />

@@ -12,14 +12,14 @@ const Header = () => {
 
   return (
     <header className=" w-full h-12 bg-background border-b border-secondary/20 flex justify-center items-center">
-      <div className="max-w-7xl w-full h-full flex items-center justify-between gap-6">
+      <div className="max-w-7xl w-full h-full flex items-center justify-between gap-6 px-4">
         <div className="flex items-center justify-start flex-1 ">
           <div className="w-2 h-2 bg-secondary rounded-full shadow-md shadow-secondary"></div>
           <a href="#" className="text-primaryText font-bold  ml-2">
             Narek <span className="text-accent">Shabandari</span>
           </a>
         </div>
-        <nav className="h-full flex-1 ">
+        <nav className="h-full flex-1 hidden md:block">
           <ul className="w-full h-full flex items-center justify-center gap-6">
             <li className="text-accent hover:text-primaryText cursor-pointer">
               <a href="#about">About</a>
