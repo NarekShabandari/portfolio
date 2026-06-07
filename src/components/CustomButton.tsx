@@ -14,7 +14,7 @@ const CustomButton = ({ children, className, ...rest }: CustomButtonProps) => {
     <button
       type="button"
       className={twMerge(
-        "min-h-10 w-full rounded-lg text-black font-semibold bg-secondary cursor-pointer",
+        "min-h-10 w-full rounded-lg text-black font-semibold bg-secondary cursor-pointer hover:bg-secondary/75",
         className,
       )}
       {...rest}

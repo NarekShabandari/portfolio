@@ -18,5 +18,4 @@ jobs:
           script: |
             cd /root/portfolio
             git pull origin main
-            docker compose down
             docker compose up -d --build
