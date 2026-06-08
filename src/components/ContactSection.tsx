@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { useState } from "react";
 import { BsTelegram } from "react-icons/bs";
 import { MdCheck, MdEmail } from "react-icons/md";
@@ -36,9 +37,13 @@ const ContactSection = () => {
   };
 
   return (
-    <section
+    <motion.section
       className="max-w-7xl mx-auto min-h-100 w-full my-15 px-10 lg:px-2"
       id="contact"
+      initial={{ opacity: 0, y: 100 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.6 }}
     >
       <div
         className={`fixed top-6 left-1/2 -translate-x-1/2 flex items-center gap-2 bg-surface text-onPrimaryText text-sm px-4 py-2 rounded-full shadow-lg transition-all duration-300 z-50 ${
@@ -97,7 +102,7 @@ const ContactSection = () => {
           <CustomButton type="submit">Send Message</CustomButton>
         </form>
       </div>
-    </section>
+    </motion.section>
   );
 };
 

@@ -1,10 +1,15 @@
+import { motion } from "framer-motion";
 import Link from "next/link";
 
 const ExperienceSection = () => {
   return (
-    <section
+    <motion.section
       className="max-w-7xl mx-auto min-h-100 w-full px-10 lg:px-2"
       id="experience"
+      initial={{ opacity: 0, y: 100 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.6 }}
     >
       <h2 className="text-3xl lg:text-4xl text-primaryText mb-10">
         Experience
@@ -127,7 +132,7 @@ const ExperienceSection = () => {
           </div>
         </li>
       </ol>
-    </section>
+    </motion.section>
   );
 };
 

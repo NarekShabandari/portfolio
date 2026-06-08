@@ -1,8 +1,14 @@
+import { motion } from "framer-motion";
+
 const AboutSection = () => {
   return (
-    <section
+    <motion.section
       className="max-w-7xl mx-auto mb-30 w-full px-10 lg:px-2"
       id="about"
+      initial={{ opacity: 0, y: 100 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.6 }}
     >
       <h2 className="text-3xl lg:text-4xl text-primaryText mb-10">About Me</h2>
       <p className="text-lg lg:text-xl text-accent leading-10">
@@ -14,7 +20,7 @@ const AboutSection = () => {
         architecture using Node.js and PHP (CodeIgniter). Adept at deploying and
         managing environments with Docker, Nginx, and Linux.
       </p>
-    </section>
+    </motion.section>
   );
 };
 
