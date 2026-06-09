@@ -15,7 +15,7 @@ const ExperienceSection = () => {
         Experience
       </h2>
 
-      <ol className="border-s px-10 border-accent/50 w-full">
+      <ol className="border-s ps-10 lg:ps-10 lg:pe-10 border-accent/50 w-full">
         <li className="w-full mb-5 relative">
           <span className="absolute -left-11 top-2 w-2 h-2 rounded-full bg-secondary"></span>
           <span className="text-secondary mb-2">2025-2026</span>
@@ -28,7 +28,7 @@ const ExperienceSection = () => {
           >
             Private Company
           </Link>
-          <p className="mb-2 lg:text-lg max-w-3/4">
+          <p className="mb-2 lg:text-lg lg:max-w-3/4">
             Lead a team of 5 engineers. Own architecture for a multi-tenant
             React/Next.js platform serving 120k+ users. Set technical direction,
             run code reviews, mentor junior-level devs.
@@ -61,7 +61,7 @@ const ExperienceSection = () => {
           >
             Private Company
           </Link>
-          <p className="mb-2 lg:text-lg max-w-3/4">
+          <p className="mb-2 lg:text-lg lg:max-w-3/4">
             Expanded into the backend stack — Node/PHP Codeigniter services.
             Designed database, shipped Docker/Nginx deploys on Linux.
           </p>
@@ -93,7 +93,7 @@ const ExperienceSection = () => {
           >
             Private Company
           </Link>
-          <p className="mb-2 lg:text-lg max-w-3/4">
+          <p className="mb-2 lg:text-lg lg:max-w-3/4">
             Contributed to the development of a multi-tenant SaaS platform,
             focusing on improving performance and user interface. Participated
             in code reviews and mentored junior developers.
@@ -120,7 +120,7 @@ const ExperienceSection = () => {
           >
             Private Company
           </Link>
-          <p className="mb-2 lg:text-lg max-w-3/4">
+          <p className="mb-2 lg:text-lg lg:max-w-3/4">
             Assisted in the development of web applications using modern
             JavaScript frameworks. Gained experience in responsive design and
             cross-browser compatibility.

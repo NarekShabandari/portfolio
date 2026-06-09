@@ -38,7 +38,7 @@ const ContactSection = () => {
 
   return (
     <motion.section
-      className="max-w-7xl mx-auto min-h-100 w-full my-15 px-10 lg:px-2"
+      className="max-w-7xl mx-auto min-h-100 w-full mt-10 lg:mt-15 mb-15 px-10 lg:px-2"
       id="contact"
       initial={{ opacity: 0, y: 100 }}
       whileInView={{ opacity: 1, y: 0 }}
