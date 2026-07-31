@@ -55,11 +55,12 @@ test.describe("Visitor contacts Narek", () => {
       await context.grantPermissions(["clipboard-read", "clipboard-write"]);
       await page.getByText(EMAIL).click();
 
-      // Toast is visible: the div should have opacity-100
-      const toast = page.locator("div").filter({ hasText: /copied to clipboard/i }).first();
+      // Target the toast by its stable positioning classes, not by text content
+      // (the broad text filter resolves to a parent wrapper div)
+      const toast = page.locator("div.fixed.top-6");
       await expect(toast).toHaveClass(/opacity-100/);
 
-      // After the component's 2-second timeout the class flips back to opacity-0
+      // After the component's 2-second setTimeout the class flips back to opacity-0
       await expect(toast).toHaveClass(/opacity-0/, { timeout: 4000 });
     });
   });
