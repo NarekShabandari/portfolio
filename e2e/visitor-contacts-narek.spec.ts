@@ -54,11 +54,13 @@ test.describe("Visitor contacts Narek", () => {
     test("toast disappears after ~2 seconds", async ({ page, context }) => {
       await context.grantPermissions(["clipboard-read", "clipboard-write"]);
       await page.getByText(EMAIL).click();
-      await expect(page.getByText(/copied to clipboard/i)).toBeVisible();
 
-      // Wait for the component's 2-second timeout to fire
-      await page.waitForTimeout(2200);
-      await expect(page.getByText(/copied to clipboard/i)).not.toBeVisible();
+      // Toast is visible: the div should have opacity-100
+      const toast = page.locator("div").filter({ hasText: /copied to clipboard/i }).first();
+      await expect(toast).toHaveClass(/opacity-100/);
+
+      // After the component's 2-second timeout the class flips back to opacity-0
+      await expect(toast).toHaveClass(/opacity-0/, { timeout: 4000 });
     });
   });
 
@@ -94,20 +96,30 @@ test.describe("Visitor contacts Narek", () => {
 
     test("Send Message button opens a mailto link in a new tab", async ({
       page,
-      context,
     }) => {
+      // Install the interceptor before the page loads so window.open is
+      // already patched when the component mounts. mailto: URLs are handled
+      // by the OS and never create a browser tab, so we capture the call.
+      await page.addInitScript(() => {
+        window.__capturedOpenUrl = "";
+        const original = window.open.bind(window);
+        window.open = (url?: string | URL, ...args) => {
+          window.__capturedOpenUrl = String(url ?? "");
+          return original(url, ...args);
+        };
+      });
+      await page.reload();
+      await page.goto("/#contact");
+
       await page.getByLabel("Name").fill("Alice");
       await page.getByLabel("Email").fill("alice@example.com");
       await page.getByLabel("Message").fill("Hello Narek!");
+      await page.getByRole("button", { name: /send message/i }).click();
 
-      const [newPage] = await Promise.all([
-        context.waitForEvent("page"),
-        page.getByRole("button", { name: /send message/i }).click(),
-      ]);
-
-      await expect(newPage).toHaveURL(
-        new RegExp(`^mailto:${EMAIL}`),
-      );
+      const url = await page.evaluate(() => window.__capturedOpenUrl);
+      expect(url).toMatch(new RegExp(`^mailto:${EMAIL}`));
+      expect(decodeURIComponent(url)).toContain("Alice");
+      expect(decodeURIComponent(url)).toContain("Hello Narek!");
     });
   });
 });

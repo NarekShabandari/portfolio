@@ -61,7 +61,9 @@ test.describe("Visitor reads the page", () => {
     });
 
     test("describes Narek as a full-stack developer", async ({ page }) => {
-      await expect(page.getByText(/full-stack developer/i)).toBeVisible();
+      // Scope to #about to avoid matching the hero intro paragraph
+      const aboutSection = page.locator("#about");
+      await expect(aboutSection.getByText(/full-stack developer/i).first()).toBeVisible();
     });
   });
 
