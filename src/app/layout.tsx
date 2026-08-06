@@ -1,4 +1,6 @@
+import { Header } from "@/components/Header";
 import type { Metadata } from "next";
+import { ThemeProvider } from "next-themes";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -24,20 +26,27 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
-      <head>
-        {process.env.NEXT_PUBLIC_UMAMI_URL &&
-          process.env.NEXT_PUBLIC_UMAMI_ID && (
-            <script
-              defer
-              src={`${process.env.NEXT_PUBLIC_UMAMI_URL}/script.js`}
-              data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID}
-            />
-          )}
-      </head>
+      {typeof window !== "undefined" && (
+        <head>
+          {process.env.NEXT_PUBLIC_UMAMI_URL &&
+            process.env.NEXT_PUBLIC_UMAMI_ID && (
+              <script
+                defer
+                src={`${process.env.NEXT_PUBLIC_UMAMI_URL}/script.js`}
+                data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID}
+              />
+            )}
+        </head>
+      )}
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        {children}
+        <ThemeProvider attribute="class">
+          <div className="bg-background">
+            <Header />
+            {children}
+          </div>
+        </ThemeProvider>
       </body>
     </html>
   );
