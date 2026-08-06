@@ -26,18 +26,16 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
-      {typeof window !== "undefined" && (
-        <head>
-          {process.env.NEXT_PUBLIC_UMAMI_URL &&
-            process.env.NEXT_PUBLIC_UMAMI_ID && (
-              <script
-                defer
-                src={`${process.env.NEXT_PUBLIC_UMAMI_URL}/script.js`}
-                data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID}
-              />
-            )}
-        </head>
-      )}
+      <head>
+        {process.env.NEXT_PUBLIC_UMAMI_URL &&
+          process.env.NEXT_PUBLIC_UMAMI_ID && (
+            <script
+              defer
+              src={`${process.env.NEXT_PUBLIC_UMAMI_URL}/script.js`}
+              data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID}
+            />
+          )}
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
