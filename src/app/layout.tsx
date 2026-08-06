@@ -26,7 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
-      {typeof window !== undefined && (
+      {/* {typeof window !== undefined && (
         <head>
           {process.env.NEXT_PUBLIC_UMAMI_URL &&
             process.env.NEXT_PUBLIC_UMAMI_ID && (
@@ -37,7 +37,7 @@ export default function RootLayout({
               />
             )}
         </head>
-      )}
+      )} */}
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
