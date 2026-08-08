@@ -24,6 +24,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  // test
   return (
     <html lang="en" suppressHydrationWarning className="scroll-smooth">
       {typeof window !== "undefined" && (
