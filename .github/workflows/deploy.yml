@@ -66,22 +66,9 @@ jobs:
     steps:
       - name: Deploy to VPS
         uses: appleboy/ssh-action@v1
-        env:
-          NEXT_PUBLIC_UMAMI_URL: ${{ vars.NEXT_PUBLIC_UMAMI_URL }}
-          NEXT_PUBLIC_UMAMI_ID: ${{ vars.NEXT_PUBLIC_UMAMI_ID }}
         with:
           host: ${{ secrets.SSH_HOST }}
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
-          envs: NEXT_PUBLIC_UMAMI_URL,NEXT_PUBLIC_UMAMI_ID
           script: |
-            set -e
-            cd /root/portfolio
-            git pull origin main
-
-            cat > .env.production <<EOF
-            NEXT_PUBLIC_UMAMI_URL=${NEXT_PUBLIC_UMAMI_URL}
-            NEXT_PUBLIC_UMAMI_ID=${NEXT_PUBLIC_UMAMI_ID}
-            EOF
-
-            docker compose --env-file .env.production up -d --build
+            bash /root/portfolio/deploy.sh
