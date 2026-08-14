@@ -5,7 +5,6 @@ on:
     branches: [main]
 
 jobs:
-  # ── 1. Unit tests (Jest + RTL) ─────────────────────────────────────────────
   unit-tests:
     name: Unit tests
     runs-on: ubuntu-latest
@@ -25,7 +24,6 @@ jobs:
       - name: Run unit tests
         run: npm test
 
-  # ── 2. E2E tests (Playwright) ──────────────────────────────────────────────
   e2e-tests:
     name: E2E tests
     runs-on: ubuntu-latest
@@ -57,7 +55,6 @@ jobs:
           path: playwright-report/
           retention-days: 7
 
-  # ── 3. Deploy (only runs if both test jobs pass) ───────────────────────────
   deploy:
     name: Deploy to VPS
     runs-on: ubuntu-latest

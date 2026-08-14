@@ -85,10 +85,6 @@ const ContactSection = () => {
                 @narek_shabandari
               </span>
             </div>
-            {/* <div className="flex items-center justify-start border border-secondary/50 px-5 py-2 rounded-full gap-4 cursor-pointer">
-              <MdWhatsapp size={32} fill="#25D366" />
-              <span className="text-primaryText ">+374 44 979896</span>
-            </div> */}
           </div>
         </div>
 
