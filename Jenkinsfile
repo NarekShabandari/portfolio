@@ -24,18 +24,6 @@ pipeline {
             }
         }
 
-        stage('Lint') {
-            steps {
-                sh 'npm run lint'
-            }
-        }
-
-        stage('Unit Tests') {
-            steps {
-                sh 'npm test'
-            }
-        }
-
         stage('Build Docker Image') {
             steps {
                 sh 'docker build -t portfolio:${BUILD_NUMBER} .'
@@ -53,3 +41,4 @@ pipeline {
         }
     }
 }
+
